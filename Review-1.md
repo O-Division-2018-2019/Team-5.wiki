@@ -33,7 +33,7 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 |19|Do you require any indication while shifting from one tune to the other?|Yes,It should make a sound as indication|Function|
 |20|Should it take less time to switch between different tunes?|yes,it should be able to change within 10 seconds|Function|
 
-## Basic survey, customer interaction and requirements\
+## Basic survey, customer interaction and requirements
 |Observation from Lit.Survey|Requirements|
 |---------------------------|------------|
 |1.People like the machine when it looks attractive|It should have good asthetics|
