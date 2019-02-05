@@ -53,10 +53,10 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 
 |Goals|Cost efficient|Safety|User friendly|Attractive|Score|
 |----|---------------|-----|--------------|--------|-------|
-|Cost efficient|****|1|1|0|2|
-|Safety|0|****|1|0|1|
-|User friendly|1|0|****|0|1|
-|Attractive|1|1|1|****|3|
+|Cost efficient|****|0|1|1|2|
+|Safety|1|****|1|1|3|
+|User friendly|0|0|****|1|1|
+|Attractive|0|0|0|****|0|
 
 ## Problem definition version 1.1
 Design a robot which can play musical instruments to entertain audience ,the robot should be affordable,it has to be safe to use,it should also  be user friendly and attractive.
