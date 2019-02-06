@@ -1,4 +1,6 @@
 # GATHERING PERTINENT INFORMATION
+# NEED STATEMENT
+For an upcoming event in KLETECH there is need for robot which can play musical instruments to entertain audience. 
 # INTRODUCTION
 Music is an art form and cultural activity whose medium is sound organized in time. Music is found in every known culture, past and present, varying widely between times and places. The origin of music dates back to around 5000 years back. Music is one of the most prominent and effective forms of recreation. Music is usually generated using special instruments. All of these instruments are to be operated by humans. Coming to robots, a robot is a machine-especially one programmable by computer-capable of carrying out complex series of actions automatically. There are many types of robots which are specially designed for specific purposes like serving in hotel, in industries in manufacturing processes etc... A robot designed to play music using musical instruments is called a musical robot or a robot musician.
 Prominent scientists and musicians involved in invention of musician robots are Eric singer, Sergi Jorda, Gordon Monahan, Miles van Dorssen and many others.
