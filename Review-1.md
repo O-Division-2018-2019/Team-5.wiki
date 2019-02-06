@@ -3,7 +3,7 @@
 ### TEAM NO:5
 ## Team members
 1. Vaidehi [1550]
-2. Harshavardhan Venkayalapathi [1551]
+2. Harsha vardhan Vankayalapati [1551]
 3. Varicuti Harshavardhan Reddy [1552]
 4. Ameena Khadri [1567]
 * Client name: Vinay sir
