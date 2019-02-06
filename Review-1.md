@@ -58,20 +58,28 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 |User friendly|0|0|****|1|1|
 |Attractive|0|0|0|****|0|
 
+### Order of priority
+1. Safety
+2. Cost efficient
+3. User friendly
+4. Attractive
+
+
+
 ## Problem definition version 1.1
-Design a robot which can play musical instruments to entertain audience ,the robot should be affordable,it has to be safe to use,it should also  be user friendly and attractive.
+Design a robot which can play musical instruments to entertain audience at an event in KLETECH ,the robot should be safe to use,it should be affordable,it should be user friendly and attractive.
 
 ## Constraints
 1. The dimensions of the Robot should be 1x1x1 in feet.
 2. The cost of the robot should be less than Rs.5000.
 3. The weight of the bot should be less than 4kg.
 4. The bot should work upto 3 hours continuously.
-5.The space occupied by the drums should be less than 2x1x1 in feet.
-6.The bot should use 3 drums to play music.
-7.The robot should be completed within 3 months.
+5. The space occupied by the drums should be less than 2x1x1 in feet.
+6. The bot should use 3 drums to play music.
+7. The robot should be completed within 3 months.
 
 ## Problem definition version 1.2
-Design a Robot which can play musical instruments,the bot should be affordable,safe,user friendly,attractive.Cost of the robot should not exceed Rs 4000/-,it should not weigh more than 4kg,it should work continuously for 3 hours at a stretch,the dimensions of the robot should be 1x1x1 in feet,the space occupied by the drums should be less than 2x1x1,the bot should use 3 drums to play music and the bot should be ready within 3 months of time.
+Design a Robot which can play musical instruments,the bot should be safe to use,affordable,user friendly and attractive.Cost of the robot should not exceed Rs 4000/-,it should not weigh more than 4kg,it should work continuously for 3 hours at a stretch,the dimensions of the robot should be 1x1x1 in feet,the space occupied by the drums should be less than 2x1x1,the bot should use 3 drums to play music and the bot should be ready within 3 months of time.
 
 ## Functions :
 
@@ -85,5 +93,5 @@ Design a Robot which can play musical instruments,the bot should be affordable,s
 
 ## Problem definition version 1.3
 
-Design a robot which can play musical instruments at an event in KLETECH to entertain the audience ,the robot should be affordable,safe to use,user friendly and attractive.All teenagers should be able to use the robot easily,its cost should be less than Rs.5000,it should work continuously for 3 hours at a stretch .Its dimensions should be 1x1x1. It should use three drums to play the music and should be ready within three months.The bot should have a  bass drum,a high tom and a high cyndal,it should play tunes selected by the user, it should perform high beats and drumrolls.The bot gives an indicating sound when a tune is changed.It should take very less time to switch to a different tune.it should use two drumsticks to play the music.
+Design a robot which can play musical instruments at an event in KLETECH to entertain the audience ,the robot should be safe to use,affordable,user friendly and attractive.All teenagers should be able to use the robot easily,it should cost less than Rs.5000,it should work continuously for 3 hours at a stretch .Its dimensions should be 1x1x1. It should use three drums to play the music and should be ready within three months.The bot should have a  bass drum,a high tom and a high cyndal,it should play tunes selected by the user, it should perform high beats and drumrolls.The bot should give an indicating sound when a tune is changed.It should take very less time to switch to a different tune and it should use two drumsticks to play the music.
   
