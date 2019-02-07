@@ -26,7 +26,7 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 |12 |Machine should be ready by?|It should be ready within 3 months|Constraint|
 |13 |No. of drums to be used?|3|Constraint|
 |14|Type of drums to be used?|Bass drum,High tom,High cyndal|Function|
-|15|Should the speaker fedd be integrated or external?| External speakers|Function|
+|15|Should the speaker fed be integrated or external?| External speakers|Function|
 |16|Tunes to be played by the robot?|Based upon the tune selected by the user|Function|
 |17|Types of sound to be made using drums?|It should be able to play high beats and drumrolls|Function|
 |18|No. of Drumsticks to be used?|2|Function|
@@ -36,7 +36,7 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 ## Basic survey, customer interaction and requirements
 |Observation from Lit.Survey|Requirements|
 |---------------------------|------------|
-|1.People like the machine when it looks attractive|It should have good asthetics|
+|1.People like the machine when it looks attractive|It should have good aesthetics|
 |2.People should feel safe when they are working with the bot|The bot should be safe to use|
 |3.The bot should be easily portable|The bot should be compact|
 |4.People like the bot when it is easy to use|Thye bot should be user friendly|
@@ -79,7 +79,7 @@ Design a robot which can play musical instruments to entertain audience at an ev
 7. The robot should be completed within 3 months.
 
 ## Problem definition version 1.2
-Design a Robot which can play musical instruments,the bot should be safe to use,affordable,user friendly and attractive.Cost of the robot should not exceed Rs 4000/-,it should not weigh more than 4kg,it should work continuously for 3 hours at a stretch,the dimensions of the robot should be 1x1x1 in feet,the space occupied by the drums should be less than 2x1x1,the bot should use 3 drums to play music and the bot should be ready within 3 months of time.
+Design a Robot which can play musical instruments,the bot should be safe to use,affordable,user friendly and attractive.Cost of the robot should not exceed Rs 5000/-,it should not weigh more than 4kg,it should work continuously for 3 hours at a stretch,the dimensions of the robot should be 1x1x1(in feet),the space occupied by the drums should be less than 2x1x1(in feet),the bot should use 3 drums to play music and the bot should be ready within 3 months of time.
 
 ## Functions :
 
@@ -93,5 +93,5 @@ Design a Robot which can play musical instruments,the bot should be safe to use,
 
 ## Problem definition version 1.3
 
-Design a robot which can play musical instruments at an event in KLETECH to entertain the audience ,the robot should be safe to use, affordable, user friendly and attractive.All teenagers should be able to use the robot easily, it should cost less than Rs.5000, it should work continuously for 3 hours at a stretch. Its dimensions should be 1x1x1. It should use three drums to play the music and should be ready within three months.The bot should have a  bass drum, a high tom and a high cyndal, it should play tunes selected by the user, it should perform high beats and drumrolls. The bot should give an indicating sound when a tune is changed. It should take very less time to switch to a different tune and it should use two drumsticks to play the music.
+Design a robot which can play musical instruments at an event in KLETECH to entertain the audience ,the robot should be safe to use, affordable, user friendly and attractive.All teenagers should be able to use the robot easily, it should cost less than Rs.5000, it should work continuously for 3 hours at a stretch. The dimensions of the bot should be 1x1x1(in feet) and the dimensions of the drums should be less than 2x1x1(in feet). It should use three drums to play the music and should be ready within three months.The bot should have a  bass drum, a high tom and a high cyndal, it should play tunes selected by the user, it should perform high beats and drumrolls. The bot should give an indicating sound when a tune is changed. It should take very less time to switch to a different tune and it should use two drumsticks to play the music.
   
