@@ -86,7 +86,6 @@ Design a Robot which can play pleasant music using drums, the bot should be able
 2. The bot can play tunes selected by the user.
 3. The bot can perform high beats and drumrolls.
 4. The bot gives an indicating sound when a tune is changed.
-5. The bot uses drumsticks to play the music.
 
 ## Problem definition version 1.3
 
