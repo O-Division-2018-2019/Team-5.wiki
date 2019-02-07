@@ -56,7 +56,7 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 |Entertaining|0|****|1|1|0|2|
 |Switching tunes swiftly|0|0|****|1|1|2|
 |Safety|0|0|0|****|1|1|
-|User-friendly|0|0|1|0|0|****|1|
+|User-friendly|0|1|0|0|****|1|
 
 ### Order of priority
 1. Playing pleasant music
