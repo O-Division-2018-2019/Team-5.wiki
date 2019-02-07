@@ -52,11 +52,11 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 ## pair-wise comparison chart (PCC)
 |Goals|Play pleasant music|Entertaining|Switching tunes swiftly|Safety|User-friendly|Score|
 |-----|-------------------|------------|-----------------------|------|-------------|-----|
-|Play pleasant music|****|1|1|1|1|4|
-|Entertaining|0|****|1|1|0|2|
-|Switching tunes swiftly|0|0|****|1|1|2|
-|Safety|0|0|0|****|1|1|
-|User-friendly|0|1|0|0|****|1|
+|**Play pleasant music**|****|1|1|1|1|4|
+|**Entertaining**|0|****|1|1|0|2|
+|**Switching tunes swiftly**|0|0|****|1|1|2|
+|**Safety**|0|0|0|****|1|1|
+|**User-friendly**|0|1|0|0|****|1|
 
 ### Order of priority
 1. Playing pleasant music
