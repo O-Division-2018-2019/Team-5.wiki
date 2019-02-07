@@ -14,7 +14,7 @@ For an upcoming event in KLETECH there is need for robot which can play musical 
 |----|---------|-----|----|
 |1  |Where is the machine going to be used?|At an event in KLETECH|Objective|
 |2   |Musical Instrument to be played |Drums|Objective|
-|3 |What is the main purpose of the bot?|It should entertain the audience at the event|Objective|
+|3 |What is the main purpose of the bot?|It should entertain the audience at the event with its pleasant music|Objective|
 |4   |Is it supposed to be user friendly?|yes it should be easy to use for teenagers|Objective|
 |5   |Is it funded by the college or by yourself?|It is self funded-means low budget|Objective|
 |6 |Is the machine supposed to be automatic/manual?| Automatic|Objective|
