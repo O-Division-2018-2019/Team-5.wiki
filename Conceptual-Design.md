@@ -1,0 +1,26 @@
+# Conceptual Design
+## Problem Definition
+
+Design a robot which should be able to produce pleasant music with drums using drumsticks at an event in KLETECH to entertain the audience. The robot should be able to switch between tunes quickly and it should also be safe and user-friendly. It should work continuously for 3 hours at a stretch. The dimensions of the bot should be 1x1x1(in feet) and the dimensions of the drums should be less than 2x1x1(in feet). It should use two drums to play the music and should be ready within three months, within the budget of Rs.5000. The bot should have a bass drum and a high tom, it should play tunes selected by the user, it should be able to perform high beats and drum rolls The bot should give an indicating sound when a tune is changed.
+
+## Black Box
+
+
+## List of Main Functions of the System
+1. Playing tunes
+1. Sound indication
+1. Ability to play bass drum and high tom
+1. Perform beats and drum rolls
+1. LED indication
+
+## User Interaction System Behavior
+|User|System|
+|----|------|
+|Connecting to a power source|Device gets started.|
+||An LED glows indicating that the device has started|
+|Connecting the bot with input source|Establishes a connection and gets ready to take command|
+|Send tune in the form of signal|Receives the signal|
+||Process and validate the signal|
+||Identifies the signal/tune to be played|
+||Identifies whether music is being played or not, if being played indicates a sound, else doesn't|
+||According to the beats in the tune the bot will hit the drums(high tom and bass drum) with the drumsticks, to produce beats and drum rolls|
