@@ -7,25 +7,26 @@ Design a robot which should be able to produce pleasant music with drums using d
 ![](https://user-images.githubusercontent.com/47116049/52968264-a7a0e900-33d2-11e9-8800-71d9197245d5.jpg)
 
 ## List of Main Functions of the System
-1. Playing tunes
-1. Sound indication
-1. Ability to play bass drum and high tom
-1. Perform beats and drum rolls
-1. LED indication
+1. Playing tunes.
+1. Sound indication.
+1. Ability to play bass drum and high tom.
+1. Perform beats and drum rolls.
+1. LED indication.
 
-## User Interaction System Behavior
+## User Interaction-System Behavior
 |User|System|
 |----|------|
 |Connecting to a power source|Device gets started.|
-||An LED glows indicating that the device has started|
-|Connecting the bot with input source|Establishes a connection and gets ready to take command|
-|Send tune in the form of signal|Receives the signal|
-||Process and validate the signal|
-||Identifies the signal/tune to be played|
-||Identifies whether music is being played or not, if being played indicates a sound, else doesn't|
-||According to the beats in the tune the bot will hit the drums(high tom and bass drum) with the drumsticks, to produce beats and drum rolls|
+||An LED glows indicating that the device has started.|
+|Connecting the bot with input source|Establishes a connection and gets ready to take command.|
+|Send tune in the form of signal|Receives the signal.|
+||Processes and validates the signal.|
+||Identifies the signal/tune to be played.|
+||Identifies whether music is being played or not, if being played indicates a sound, else doesn't.|
+||According to the beats in the tune the bot hits the high tom and the bass drum with the drumsticks, to produce beats and drum rolls.|
 
 ## Functional Tree
+![](https://user-images.githubusercontent.com/47116049/52970988-c657ad80-33db-11e9-9c7d-1939feb5c8b7.jpeg)
 
 ## Glass Box
 ![](https://user-images.githubusercontent.com/47116049/52969220-93aab680-33d5-11e9-9dbd-d0e1bae4f422.jpg)
@@ -36,4 +37,4 @@ Design a robot which should be able to produce pleasant music with drums using d
 |1.|Connecting bot with source|Bluetooth|WiFi|USB cable||
 |2.|Sending and receiving signals|Bluetooth|IR|USB cable|Transponder prosthetic sensor|
 |3.|Indicating sound|Small speakers|IC melody|Sound transducer||
-|4.|Movement of drumsticks|Cam|Spring and string|Coded servo motor|Electromagnetism|
+|4.|Movement of drumsticks|Cam|Spring and string|Coded servo motor|Electromagnetic induction|
