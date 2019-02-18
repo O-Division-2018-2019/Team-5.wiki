@@ -24,3 +24,15 @@ Design a robot which should be able to produce pleasant music with drums using d
 ||Identifies the signal/tune to be played|
 ||Identifies whether music is being played or not, if being played indicates a sound, else doesn't|
 ||According to the beats in the tune the bot will hit the drums(high tom and bass drum) with the drumsticks, to produce beats and drum rolls|
+
+## Functional Tree
+
+## Glass Box
+
+## Morphological Chart
+|Sl.no.|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|------|--------|------|------|------|------|
+|1.|Connecting bot with source|Bluetooth|WiFi|USB cable||
+|2.|Sending and receiving signals|Bluetooth|IR|USB cable|Transponder prosthetic sensor|
+|3.|Indicating sound|Small speakers|IC melody|Sound transducer||
+|4.|Movement of drumsticks|Cam|Spring and string|Coded servo motor|Electromagnetism|
