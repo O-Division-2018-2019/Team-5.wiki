@@ -1,3 +1,10 @@
+ # Prioritized Objectives
+1. Playing pleasant music
+1. Ability to switch tunes
+1. Entertaining
+1. User-friendly
+1. Safety
+
 # Weights assigned to prioritized objectives
 |**Objectives**|**Weightage**|
 |--------------|-------------|
