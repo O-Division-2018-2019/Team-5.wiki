@@ -37,4 +37,4 @@ Design a robot which should be able to produce pleasant music with drums using d
 |1.|Connecting bot with source|Bluetooth|WiFi|USB cable||
 |2.|Sending and receiving signals|Bluetooth|IR|USB cable|Transponder prosthetic sensor|
 |3.|Indicating sound|Small speakers|IC melody|Sound transducer||
-|4.|Movement of drumsticks|Cam|Spring and string|Coded servo motor|Electromagnetic induction|
+|4.|Movement of drumsticks|Cam mechanism|Spring and string|Coded servo motor|Electromagnetic induction|
