@@ -1,4 +1,4 @@
- # Prioritized Objectives
+Quick  # Prioritized Objectives
 1. Playing pleasant music
 1. Ability to switch tunes
 1. Entertaining
@@ -22,9 +22,9 @@
 |**Entertaining**|5|Datum|+|++|-|
 |**User-friendly**|4|Datum|-|++|+|
 |**Safety**|2|Datum|-|+|-|
-|**+Score**|0|21|26|16|
-|**-Score**|0|18|8|15|
-|**Total**|0|3|18|1|
+|**+Score**|0|0|21|26|16|
+|**-Score**|0|0|18|8|15|
+|**Total**|0|0|3|18|1|
 
 ##  The Best Concept selected is: Design Idea 4
 
