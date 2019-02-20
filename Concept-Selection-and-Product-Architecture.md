@@ -85,7 +85,7 @@
 |Material Interaction|No|No|
 |Spatial Interaction|No|No|
 
-Explanation: When the user turns the bot on an LED glows(light energy). Based on the input given by the user there is production of sound(Data). Music is played based on the input given by the user in the form of data.
+Explanation: When the user turns the bot on an LED glows so there is energy interaction between sub system 1 and 2. Based on the input given by the user there is production of sound so, there is data interaction between sub system 1 and 2. Music is played based on the input given by the user in the form of data so there is data interaction between subsystem 1 and 3.
 
 
 
