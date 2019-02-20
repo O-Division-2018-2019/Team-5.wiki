@@ -109,7 +109,7 @@ Explanation: When the user turns the bot on an LED glows(light energy). Based on
 |Material Interaction|No|No|
 |Spatial Interaction|No|No|
 
-Explanation:Electricity flows from sub system 2 to 3 directly, so there is energy interaction between subsystem 2 and 3. There is flow of data from sub system 1 to 3 through 2, so there is data interaction between sub system 2 and 3.
+Explanation: Electricity flows from sub system 2 to 3 directly, so there is energy interaction between subsystem 2 and 3. There is flow of data from sub system 1 to 3 through 2, so there is data interaction between sub system 2 and 3.
 
 
 
