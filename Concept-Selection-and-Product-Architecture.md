@@ -54,13 +54,90 @@
 ||**User-friendly**|+4|Operating speed of bot is higher compared to that of one in design 1 |
 ||**Safety**|-2|Static currents may form on surface of the drum| 
 
-# Identified Sub Systems list
+
+## Selected design is Design idea 3.
+
+## Identified Sub Systems list
 
 |**Sl.No**|Sub System name|
 |---------|---------------|
-|1|||
-|2|||
-|3|||
+|1|Data Flow ||
+|2|Digital Indication||
+|3|Articulation||
+
+
+## Functional Tree vs Component Hierarchy
+
+
+
+
+
+
+
+
+## Sub-System Interactions Details Table
+
+
+|Sub system 1|Sub system 2|Sub system3|
+|-|-----------|-----------|
+|Energy Interaction|Yes|No|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|No|No|
+|Spatial Interaction|No|No|
+
+Explanation: When the user turns the bot on an LED glows(light energy). Based on the input given by the user there is production of sound(Data). Music is played based on the input given by the user in the form of data.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+|Sub system 2|Sub system 1|Sub system3|
+|-|-----------|-----------|
+|Energy Interaction|Yes|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|No|No|
+|Spatial Interaction|No|No|
+
+Explanation:Electricity flows from sub system 2 to 3 directly, so there is energy interaction between subsystem 2 and 3. There is flow of data from sub system 1 to 3 through 2, so there is data interaction between sub system 2 and 3.
+
+
+
+
+
+
+|Sub system 3|Sub system 1|Sub system2|
+|-|-----------|-----------|
+|Energy Interaction|No|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|No|No|
+|Spatial Interaction|No|No|
+
+
+Explanation: There is flow of data from subsystem 1 to three through 2, so there is data interaction between sub system 2 and 3. Music is played based on the input data given, so there is data interaction betrween sub system 1 and 3.
+
+
+
+ 
+
+
+
+
+
+
+
+
+
 
 
 
