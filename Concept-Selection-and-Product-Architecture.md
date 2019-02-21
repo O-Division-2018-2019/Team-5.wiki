@@ -58,7 +58,7 @@
 ## Selected design is Design idea 3.
 
 ## Clustering of sub-function and function in to sub-system in function tree
-
+![](https://user-images.githubusercontent.com/47116049/53139673-69f9b700-35b0-11e9-9219-029eeb1e521d.jpg)
 
 ## Identified Sub Systems list
 
