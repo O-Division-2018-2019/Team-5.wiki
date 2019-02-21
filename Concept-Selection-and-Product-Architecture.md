@@ -33,7 +33,7 @@
 |**Design Idea 2**|**Objective**|**Score given**|**Justification**|
 |-----------------|-------------|---------------|-----------------|
 ||**Playing pleasant music**|+16|It can play a drum with two drumsticks at a time|
-||**Ability to switch tunes**|-12|Motion of DC motor will be slow, so changing tunes will e difficult|
+||**Ability to switch tunes**|-12|Motion of DC motor will be slow, so changing tunes will be difficult|
 ||**Entertaining**|+5|It can play high beats easily|
 ||**User-friendly**|-4|DC motor can't change tune quickly|
 ||**Safety**|-2|Strings and springs are not safe to use| 
@@ -56,6 +56,9 @@
 
 
 ## Selected design is Design idea 3.
+
+## Clustering of sub-function and function in to sub-system in function tree
+
 
 ## Identified Sub Systems list
 
