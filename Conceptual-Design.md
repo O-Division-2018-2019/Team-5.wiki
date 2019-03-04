@@ -26,7 +26,7 @@ Design a robot which should be able to produce pleasant music with drums using d
 ||According to the beats in the tune the bot hits the high tom and the bass drum with the drumsticks, to produce beats and drum rolls.|
 
 ## Functional Tree
-![](https://user-images.githubusercontent.com/47116049/52999546-1a9a7600-344c-11e9-80c3-293173a18ca8.jpg)
+![](https://user-images.githubusercontent.com/47116049/53742150-fadc6680-3ebd-11e9-852d-633b5516ce77.jpg)
 
 ## Glass Box
 ![](https://user-images.githubusercontent.com/47116049/53001795-7ca9aa00-3451-11e9-9f8d-30a0df4d7612.jpg)
