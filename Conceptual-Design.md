@@ -4,7 +4,7 @@
 Design a robot which should be able to produce pleasant music with drums using drumsticks at an event in KLETECH to entertain the audience. The robot should be able to switch between tunes quickly and it should also be safe and user-friendly. It should work continuously for 3 hours at a stretch. The dimensions of the bot should be 1x1x1(in feet) and the dimensions of the drums should be less than 2x1x1(in feet). It should use two drums to play the music and should be ready within three months, within the budget of Rs.5000. The bot should have a bass drum and a high tom, it should play tunes selected by the user, it should be able to perform high beats and drum rolls The bot should give an indicating sound when a tune is changed.
 
 ## Black Box
-![](https://user-images.githubusercontent.com/47116049/52999820-ca6fe380-344c-11e9-8de6-44199e3bb876.jpeg)
+![](https://user-images.githubusercontent.com/47116049/53742002-a46f2800-3ebd-11e9-9555-31686d0258ef.jpg)
 
 ## List of Main Functions of the System
 1. Playing tunes.
