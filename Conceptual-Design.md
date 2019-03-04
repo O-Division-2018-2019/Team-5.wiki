@@ -29,7 +29,7 @@ Design a robot which should be able to produce pleasant music with drums using d
 ![](https://user-images.githubusercontent.com/47116049/53742150-fadc6680-3ebd-11e9-852d-633b5516ce77.jpg)
 
 ## Glass Box
-![](https://user-images.githubusercontent.com/47116049/53001795-7ca9aa00-3451-11e9-9f8d-30a0df4d7612.jpg)
+![](https://user-images.githubusercontent.com/47116049/53742211-23646080-3ebe-11e9-9c7f-50fe79bf0ee3.jpg)
 
 ## Morphological Chart
 |Sl.no.|Function|Mean 1|Mean 2|Mean 3|Mean 4|
