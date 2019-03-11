@@ -17,31 +17,31 @@
 # PUGH Chart
 |**Objectives**|**Weightage**|**Design Idea 1**|**Design Idea 2**|**Design Idea 3**|**Design Idea 4**|
 |--------------|-------------|-----------------|-----------------|-----------------|-----------------|
-|**Playing pleasant music**|8|Datum|++|-|-|
-|**Ability to switch tunes**|6|Datum|--|+|++|
+|**Playing pleasant music**|8|Datum|+|--|-|
+|**Ability to switch tunes**|6|Datum|--|--|++|
 |**Entertaining**|5|Datum|+|++|-|
 |**User-friendly**|4|Datum|-|++|+|
-|**Safety**|2|Datum|-|+|-|
-|**+Score**|0|0|21|26|16|
-|**-Score**|0|0|18|8|15|
-|**Total**|0|0|3|18|1|
+|**Safety**|2|Datum|-|+|--|
+|**+Score**|0|0|13|20|16|
+|**-Score**|0|0|18|28|17|
+|**Total**|0|0|-5|-8|-1|
 
-##  The Best Concept selected is: Design Idea 3
+##  The Best Concept selected is: Design Idea 1
 
 # Justifications:
 
 |**Design Idea 2**|**Objective**|**Score given**|**Justification**|
 |-----------------|-------------|---------------|-----------------|
-||**Playing pleasant music**|+16|It can play a drum with two drumsticks at a time|
-||**Ability to switch tunes**|-12|Motion of DC motor will be slow, so changing tunes will be difficult|
+||**Playing pleasant music**|+8|It can play a drum with two drumsticks at a time|
+||**Ability to switch tunes**|-12|Motion of stick using DC and string isn't feasible enough to change quickly|
 ||**Entertaining**|+5|It can play high beats easily|
 ||**User-friendly**|-4|DC motor can't change tune quickly|
 ||**Safety**|-2|Strings and springs are not safe to use| 
 
 |**Design Idea 3**|**Objective**|**Score given**|**Justification**|
 |-----------------|-------------|---------------|-----------------|
-||**Playing pleasant music**|-8|Giving tunes with gestures is difficult|
-||**Ability to switch tunes**|+6|User can change tune whenever he wants as control will be in his hand|
+||**Playing pleasant music**|-16|Giving tunes with gestures is difficult|
+||**Ability to switch tunes**|-12|User have to give tune with hand which is not so easy to be given so it'll not be quick enough to change|
 ||**Entertaining**|+10|It is intuitive, so it will be more entertaining|
 ||**User-friendly**|+8|User can control input easily|
 ||**Safety**|+2|Design 1(Datum) has springs, so comparatively design 3 is safer than design 1|
@@ -52,7 +52,7 @@
 ||**Ability to switch tunes**|+12|Changing direction of current in solenoid is very quick and easy|
 ||**Entertaining**|-5|High pitch sounds will not be entertaining|
 ||**User-friendly**|+4|Operating speed of bot is higher compared to that of one in design 1 |
-||**Safety**|-2|Static currents may form on surface of the drum| 
+||**Safety**|-4|Static currents may form on surface of the drum which is not safe| 
 
 
 ## Selected design is Design idea 3.
