@@ -1,6 +1,6 @@
 # Bill Of Materials
 
-## Subsystem 1-Data Flow
+## Subsystem 1 - Data Flow
 |Sl.no|Part name|Material with which the part is made of|Description|Quantity|Fabrication|
 |-----|---------|---------------------------------------|-----------|--------|-----------|
 |1|Micro controller|Arduino mega|AT2560|1|-|
@@ -8,7 +8,7 @@
 |3|Breadboard||400 point solderless breadboard, 0.1 inches hole to hole spacing|1|-|
 |4|Jumper wires||||-|
 
-## Subsystem 2-Digital Indication
+## Subsystem 2 - Digital Indication
 |Sl.no|Part name|Material with which the part is made of|Description|Quantity|Fabrication|
 |-----|---------|---------------------------------------|-----------|--------|-----------|
 |1|LED bulbs|Phosphor|Forward voltage:3.5V, Wavelength:400nm-700nm|1|-|
@@ -18,7 +18,7 @@
 |5|Jumper wires||||-|
 |6|Piezo speaker||Range:1-5kHz|1|-|
 
-## Subsystem 3-Articulation
+## Subsystem 3 - Articulation
 |Sl.no|Part name|Material with which the part is made of|Description|Quantity|Fabrication|
 |-----|---------|---------------------------------------|-----------|--------|-----------|
 |1|Bass drum|Plastic|Diameter:51-56cm Depth:30-56cm|1|-|
@@ -30,14 +30,22 @@
 
 
 # Electronic Circuit Diagram
-Subsystem 1 - Data Flow
+## Subsystem 1 - Data Flow
 
 
 ![image](https://user-images.githubusercontent.com/47130985/54143040-f8928300-444e-11e9-9e6e-112b8b958fe2.png)
 
-Subsystem 2 - Digital Indication
+## Subsystem 2 - Digital Indication
 
 ![image](https://user-images.githubusercontent.com/47130985/54143375-b87fd000-444f-11e9-9870-8ad6f18ec0ed.png)
+
+
+## Subsystem 3 - Articulation
+
+![image](https://user-images.githubusercontent.com/47130985/54143521-0563a680-4450-11e9-904a-c343a1961597.png)
+
+
+
 
 
 
