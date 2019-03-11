@@ -1,6 +1,6 @@
-# Bill of materials
+# Bill Of Materials
 
-## Subsystem 1-Data flow
+## Subsystem 1-Data Flow
 |Sl.no|Part name|Material with which the part is made of|Description|Quantity|Fabrication|
 |-----|---------|---------------------------------------|-----------|--------|-----------|
 |1|Micro controller|Arduino mega|AT2560|1|-|
@@ -8,7 +8,7 @@
 |3|Breadboard||400 point solderless breadboard, 0.1 inches hole to hole spacing|1|-|
 |4|Jumper wires||||-|
 
-## Subsystem 2-Digital indication
+## Subsystem 2-Digital Indication
 |Sl.no|Part name|Material with which the part is made of|Description|Quantity|Fabrication|
 |-----|---------|---------------------------------------|-----------|--------|-----------|
 |1|LED bulbs|Phosphor|Forward voltage:3.5V, Wavelength:400nm-700nm|1|-|
@@ -27,6 +27,15 @@
 |4|DC motor||||-|
 |5|Cam|Acrylic sheet|||-|
 |6|Relay||||-|
+
+
+# Electronic Circuit Diagram
+subsystem 1 - Data Flow
+
+
+![image](https://user-images.githubusercontent.com/47130985/54143040-f8928300-444e-11e9-9e6e-112b8b958fe2.png)
+
+
 
 
 
