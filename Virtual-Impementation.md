@@ -30,10 +30,16 @@
 
 
 # Electronic Circuit Diagram
-subsystem 1 - Data Flow
+Subsystem 1 - Data Flow
 
 
 ![image](https://user-images.githubusercontent.com/47130985/54143040-f8928300-444e-11e9-9e6e-112b8b958fe2.png)
+
+Subsystem 2 - Digital Indication
+
+![image](https://user-images.githubusercontent.com/47130985/54143375-b87fd000-444f-11e9-9870-8ad6f18ec0ed.png)
+
+
 
 
 
