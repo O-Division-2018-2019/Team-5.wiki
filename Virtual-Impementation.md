@@ -24,7 +24,7 @@
 |1|Bass drum|Plastic|Diameter:51-56cm Depth:30-56cm|1|-|
 |2|High tom|Plastic|Diameter:15-51cm Depth:61cm|1|-|
 |3|Drumsticks|Plastic|Length:20-30cm|2|-|
-|4|DC motor||60rpm||-|
+|4|DC motor||60rpm|2|-|
 |5|Cam|Acrylic sheet|||-|
 |6|Relay||5V 10A|2|-|
 
