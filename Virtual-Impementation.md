@@ -6,7 +6,7 @@
 |1|Micro controller|Arduino mega|AT2560|1|-|
 |2|Bluetooth module|HC-06|Operating frequency:2.4GHz, Supply voltage:3.3V 50mA|1|-|
 |3|Breadboard||400 point solderless breadboard, 0.1 inches hole to hole spacing|1|-|
-|4|Jumper wires||||-|
+|4|Jumper wires|Tin plated soft copper|Resistance:0.54m ohms per cm||-|
 
 ## Subsystem 2 - Digital Indication
 |Sl.no|Part name|Material with which the part is made of|Description|Quantity|Fabrication|
