@@ -1,3 +1,35 @@
+# Flow Chart
+## Subsystem 1 - Data flow
+
+![](https://user-images.githubusercontent.com/47116049/54331008-0528fe00-463e-11e9-9dad-222481c871bd.jpg)
+
+## Subsystem 2 - Digital indication
+
+![](https://user-images.githubusercontent.com/47116049/54330961-d579f600-463d-11e9-8d5c-9191bcaee9ea.jpg)
+
+
+## Subsystem 3 - Articulation
+
+![](https://user-images.githubusercontent.com/47116049/54330949-c98e3400-463d-11e9-8123-f06f55d2ea95.jpg
+
+
+# Electronic Circuit Diagram
+## Subsystem 1 - Data Flow
+
+
+![image](https://user-images.githubusercontent.com/47130985/54143040-f8928300-444e-11e9-9e6e-112b8b958fe2.png)
+
+## Subsystem 2 - Digital Indication
+
+
+![image](https://user-images.githubusercontent.com/47130985/54330937-b4190a00-463d-11e9-9583-bcf223084488.png)
+
+
+## Subsystem 3 - Articulation
+
+![image](https://user-images.githubusercontent.com/47130985/54143521-0563a680-4450-11e9-904a-c343a1961597.png)
+
+
 # Bill Of Materials
 
 ## Subsystem 1 - Data Flow
@@ -29,35 +61,7 @@
 |6|Relay||5V 10A|2|-|
 |7|Spring|||2|-|
 
-# Electronic Circuit Diagram
-## Subsystem 1 - Data Flow
 
-
-![image](https://user-images.githubusercontent.com/47130985/54143040-f8928300-444e-11e9-9e6e-112b8b958fe2.png)
-
-## Subsystem 2 - Digital Indication
-
-
-![image](https://user-images.githubusercontent.com/47130985/54330937-b4190a00-463d-11e9-9583-bcf223084488.png)
-
-
-## Subsystem 3 - Articulation
-
-![image](https://user-images.githubusercontent.com/47130985/54143521-0563a680-4450-11e9-904a-c343a1961597.png)
-
-# Flow Chart
-## Sub System 1 Data flow
-
-![](https://user-images.githubusercontent.com/47116049/54331008-0528fe00-463e-11e9-9dad-222481c871bd.jpg)
-
-## Sub system 2 Digital indication
-
-![](https://user-images.githubusercontent.com/47116049/54330961-d579f600-463d-11e9-8d5c-9191bcaee9ea.jpg)
-
-
-## Subsystem 3 Articulation
-
-![](https://user-images.githubusercontent.com/47116049/54330949-c98e3400-463d-11e9-8123-f06f55d2ea95.jpg)
 
 
 
