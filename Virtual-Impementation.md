@@ -38,7 +38,8 @@
 ## Subsystem 2 - Digital Indication
 
 
-![image](https://user-images.githubusercontent.com/47130985/54330872-7320f580-463d-11e9-8c23-7f69cba0954e.png)
+![image](https://user-images.githubusercontent.com/47130985/54330937-b4190a00-463d-11e9-9583-bcf223084488.png)
+
 
 ## Subsystem 3 - Articulation
 
