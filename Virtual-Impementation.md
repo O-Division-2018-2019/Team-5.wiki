@@ -15,7 +15,7 @@
 |2|Resistor|Carbon|Resistance:100 ohms|1|-|
 |3|Bluetooth module|HC-06|Operating frequency:2.4GHz, Supply voltage:3.3V 50mA|1|-|
 |4|IC module|Silicon|Input supply:35V,750mA, Output supply:5V|1|
-|5|Jumper wires||||-|
+|5|Jumper wires|Tin plated soft copper|Resistance:0.54m ohms per cm||-|
 |6|Piezo speaker||Range:1-5kHz|1|-|
 
 ## Subsystem 3 - Articulation
@@ -26,7 +26,7 @@
 |3|Drumsticks|Plastic|Length:20-30cm|2|-|
 |4|DC motor||||-|
 |5|Cam|Acrylic sheet|||-|
-|6|Relay||||-|
+|6|Relay||5V 10A|2|-|
 
 
 # Electronic Circuit Diagram
