@@ -10,7 +10,7 @@
 
 ## Subsystem 3 - Articulation
 
-![](https://user-images.githubusercontent.com/47116049/54330949-c98e3400-463d-11e9-8123-f06f55d2ea95.jpg
+
 
 
 # Electronic Circuit Diagram
