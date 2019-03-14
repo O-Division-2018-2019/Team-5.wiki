@@ -45,9 +45,12 @@
 
 ![image](https://user-images.githubusercontent.com/47130985/54143521-0563a680-4450-11e9-904a-c343a1961597.png)
 
+# Flow Chart
+## Sub System 1 Data flow
 
+![](https://user-images.githubusercontent.com/47116049/54331008-0528fe00-463e-11e9-9dad-222481c871bd.jpg)
 
-
+## Sub system 2 Digital indication
 
 
 
