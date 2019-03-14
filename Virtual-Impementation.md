@@ -27,7 +27,7 @@
 |4|DC motor||60rpm|2|-|
 |5|Cam|Acrylic sheet|||-|
 |6|Relay||5V 10A|2|-|
-
+|7|Spring|||2|-|
 
 # Electronic Circuit Diagram
 ## Subsystem 1 - Data Flow
@@ -57,6 +57,7 @@
 
 ## Subsystem 3 Articulation
 
+![](https://user-images.githubusercontent.com/47116049/54330949-c98e3400-463d-11e9-8123-f06f55d2ea95.jpg)
 
 
 
