@@ -27,7 +27,6 @@
 
 ## Subsystem 3 - Articulation
 
-![image](https://user-images.githubusercontent.com/47130985/54143521-0563a680-4450-11e9-904a-c343a1961597.png)
 
 
 # Bill Of Materials
