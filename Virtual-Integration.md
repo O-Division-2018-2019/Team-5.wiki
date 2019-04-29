@@ -8,7 +8,6 @@
 ![image](https://user-images.githubusercontent.com/47130985/56914620-2cdf0300-6ad2-11e9-93d0-50fc8d73e008.png)
 
 
-![](https://user-images.githubusercontent.com/47116049/54331008-0528fe00-463e-11e9-9dad-222481c871bd.jpg)
 # Circuit diagram of entire subsystem
 
 
