@@ -1,7 +1,7 @@
  
 
 
-# Flow char of entire system
+# Flow chart of entire system
 
 
 
