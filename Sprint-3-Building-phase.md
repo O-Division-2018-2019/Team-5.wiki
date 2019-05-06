@@ -1,6 +1,6 @@
 
 ## Sub system name:
-## Articulation  
+## **ARTICULATION**
 ## Fabrication plan:  
 *  8-mm foam sheet
 *  Nuts and Bolts
@@ -20,5 +20,69 @@ The two drums Bass drum and High tom are fixed vertically on a foam sheet using 
 Music is played based on the input given by the user in the form of data so there is data interaction between the data flow subsystem and this subsystem.Electricity flows from the digital indication subsystem to this subsystem so there is energy interaction between these sub systems.
 
 ## Program:
+int i;  
+void setup() {  
+  pinMode(4,OUTPUT);  
+pinMode(5,OUTPUT);  
+pinMode(6,OUTPUT);  
+pinMode(7,OUTPUT);  
+Serial.begin(9600);    
+}  
+
+void loop() {  
+char data=Serial.read();  
+if(data=='1')  
+{    
+  for(i=0;i<10;i++)  
+{  
+  digitalWrite(4,LOW);  
+digitalWrite(5,HIGH);  
+digitalWrite(6,LOW);  
+digitalWrite(7,LOW);  
+delay(200);  
+digitalWrite(4,LOW);  
+digitalWrite(5,LOW);  
+digitalWrite(6,LOW);  
+digitalWrite(7,HIGH);  
+delay(200);  
+digitalWrite(6,LOW);  
+digitalWrite(7,HIGH);  
+digitalWrite(4,LOW);   
+digitalWrite(5,HIGH);   
+delay(200);  
+digitalWrite(4,LOW);  
+digitalWrite(5,LOW);  
+digitalWrite(6,LOW);  
+digitalWrite(7,LOW);  
+delay(200);  
+};  
+}  
+if(data=='2')  
+{       
+  for(i=0;i<10;i++)  
+  {  
+  digitalWrite(4,LOW);  
+  digitalWrite(5,HIGH);  
+  digitalWrite(6,LOW);  
+  digitalWrite(7,HIGH);  
+  delay(200);  
+  digitalWrite(4,LOW);  
+  digitalWrite(5,HIGH);  
+  digitalWrite(6,LOW);  
+  digitalWrite(7,LOW);  
+  delay(400);  
+  digitalWrite(4,LOW);  
+  digitalWrite(5,HIGH);  
+  digitalWrite(6,LOW);  
+  digitalWrite(7,HIGH);  
+  delay(200);  
+  digitalWrite(4,LOW);  
+  digitalWrite(5,LOW);  
+  digitalWrite(6,LOW);  
+  digitalWrite(7,HIGH);   
+  delay(400);  
+}  
+}  
+}  
 ## Built sub system photo:
-## Functionality test report:
+
