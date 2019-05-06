@@ -1,5 +1,5 @@
-## Subsystem name:  
-## Digital Indication
+## Sub system name:  
+## **DIGITAL INDICATION**
  ## Fabrication plan:  
 *   LED  
 *   Arduino  
@@ -33,3 +33,5 @@ When tune is changed there is sound indication given by the piezo buzzer so ther
  delay(1000);  
  }  
 ## Built sub system photo:
+* **LED**
+![](https://user-images.githubusercontent.com/47130878/57239532-c7e35a00-7049-11e9-8003-0ff7803fb21d.jpg)
