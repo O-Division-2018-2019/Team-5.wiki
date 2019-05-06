@@ -83,7 +83,10 @@ if(data=='2')
 }  
 }  
 }  
-## Built sub system photo:
-![](https://user-images.githubusercontent.com/47130878/57234187-bf852200-703d-11e9-90da-39d2a815a2f3.jpg)
-![](https://user-images.githubusercontent.com/47130878/57234181-bd22c800-703d-11e9-8f35-8deb1845eca0.jpg)
-![](https://user-images.githubusercontent.com/47130878/57234205-c875f380-703d-11e9-84d6-99c8427b8b63.jpg)
+## Built sub system photo:    
+* **HIGH TOM**  
+![](https://user-images.githubusercontent.com/47130878/57234187-bf852200-703d-11e9-90da-39d2a815a2f3.jpg)      
+![](https://user-images.githubusercontent.com/47130878/57234181-bd22c800-703d-11e9-8f35-8deb1845eca0.jpg)    
+* **BASS DRUM**  
+![](https://user-images.githubusercontent.com/47130878/57234205-c875f380-703d-11e9-84d6-99c8427b8b63.jpg)    
+![](https://user-images.githubusercontent.com/47130878/57234189-c1e77c00-703d-11e9-8e80-962ccc1b47ff.jpg)    
