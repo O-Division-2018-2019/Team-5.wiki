@@ -34,4 +34,8 @@ When tune is changed there is sound indication given by the piezo buzzer so ther
  }  
 ## Built sub system photo:
 * **LED**
-![](https://user-images.githubusercontent.com/47130878/57239532-c7e35a00-7049-11e9-8003-0ff7803fb21d.jpg)
+![](https://user-images.githubusercontent.com/47130878/57239532-c7e35a00-7049-11e9-8003-0ff7803fb21d.jpg)  
+
+
+* **Buzzer**  
+![](https://user-images.githubusercontent.com/47130878/57239540-cdd93b00-7049-11e9-811c-a5621140e2be.jpg)
