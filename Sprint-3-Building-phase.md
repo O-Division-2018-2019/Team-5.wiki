@@ -1,4 +1,3 @@
-
 ## Sub system name:
 ## **ARTICULATION**
 ## Fabrication plan:  
@@ -85,4 +84,4 @@ if(data=='2')
 }  
 }  
 ## Built sub system photo:
-
+![](https://user-images.githubusercontent.com/47130878/57234181-bd22c800-703d-11e9-8f35-8deb1845eca0.jpg)
