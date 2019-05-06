@@ -5,4 +5,5 @@
 * Breadboard
 * Jumper wires
 * 2 channel relay
+* Bluetooth module
 * 
