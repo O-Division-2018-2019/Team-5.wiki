@@ -1,10 +1,16 @@
 ## Subsystem name:  
 ## Digital Indication
  ## Fabrication plan:  
-LED is connected to arduino through jumper wires. Piezo buzzer is connected to arduino via breadboard.
+*   LED  
+*   Arduino  
+*   Jumper wires  
+*   Piezo buzzer  
+*   Breadboard  
+*   Resistor  
+LED is connected to arduino through jumper wires. Piezo buzzer with 10 ohm resistor is connected to arduino via breadboard.
 ## Interaction aspect details:  
- When the user turns the bot on an LED glows so there is energy interaction between this sub system and data flow sub system. Based on the input given by the user there is production of sound so, there is data interaction between data flow sub system and this sub system.  
-When tune is changed there is sound indication given by the piezo buzzer so there is sound energy interaction between data flow sub system and this sub system
+When the user turns the bot on an LED glows so there is energy interaction between this sub system and data flow sub system. Based on the input given by the user there is production of sound so, there is data interaction between data flow sub system and this sub system.  
+When tune is changed there is sound indication given by the piezo buzzer so there is sound energy interaction between data flow sub system and this sub system.
 
 
 
