@@ -17,4 +17,8 @@ The two drums Bass drum and High tom are fixed vertically on a foam sheet using 
 
 ## Interaction aspect details:
 
+Music is played based on the input given by the user in the form of data so there is data interaction between the data flow subsystem and this subsystem.Electricity flows from the digital indication subsystem to this subsystem so there is energy interaction between these sub systems.
 
+## Program:
+## Built sub system photo:
+## Functionality test report:
