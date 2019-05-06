@@ -26,3 +26,6 @@ When tune is changed there is sound indication given by the piezo buzzer so ther
  digitalWrite(13,LOW);  
  delay(1000);  
  }  
+## Functionality test report:
+When the bot is turned on an LED glows indicating that the bot has started.The LED glows for 2 seconds and stops.
+When the tune is changed there is sound indication given by the piezo buzzer.
