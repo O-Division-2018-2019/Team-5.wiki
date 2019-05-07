@@ -13,6 +13,153 @@
 Connections are made as per the circuit diagram.Casing of the components is done using foam sheet, hinges, clamps, nuts and bolts
   
 ## Program:  
+
+int piezoPin=8;
+
+int i;
+
+void setup() 
+{
+  // put your setup code here, to run once:
+
+  pinMode(4,OUTPUT);
+
+pinMode(5,OUTPUT);
+
+pinMode(6,OUTPUT);
+
+pinMode(7,OUTPUT);
+
+Serial.begin(9600);
+
+pinMode(13,OUTPUT);
+
+digitalWrite(13,HIGH);
+
+delay(2000);
+
+digitalWrite(13,LOW);
+
+delay(1000);
+
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+
+char data=Serial.read();
+
+if(data=='1')
+
+{
+
+  tone(piezoPin, 1000, 500);
+
+
+for(i=0;i<10;i++)
+{
+
+  digitalWrite(4,LOW);
+
+digitalWrite(5,HIGH);
+
+digitalWrite(6,LOW);
+
+digitalWrite(7,LOW);
+
+delay(200);
+
+digitalWrite(4,LOW);
+
+digitalWrite(5,LOW);
+
+digitalWrite(6,LOW);
+
+digitalWrite(7,HIGH);
+
+delay(200);
+
+digitalWrite(6,LOW);
+
+digitalWrite(7,HIGH);
+
+digitalWrite(4,LOW); 
+
+digitalWrite(5,HIGH); 
+
+delay(200);
+
+digitalWrite(4,LOW);
+
+digitalWrite(5,LOW);
+
+digitalWrite(6,LOW);
+
+digitalWrite(7,LOW);
+
+delay(200);
+
+};
+
+}
+
+if(data=='2')
+
+{ 
+ 
+ tone(piezoPin, 1000, 500);
+
+  for(i=0;i<10;i++)
+
+  {
+
+  digitalWrite(4,LOW);
+
+  digitalWrite(5,HIGH);
+
+  digitalWrite(6,LOW);
+
+  digitalWrite(7,HIGH);
+
+  delay(200);
+
+  digitalWrite(4,LOW);
+
+  digitalWrite(5,HIGH);
+
+  digitalWrite(6,LOW);
+
+  digitalWrite(7,LOW);
+
+  delay(400);
+
+  digitalWrite(4,LOW);
+
+  digitalWrite(5,HIGH);
+
+  digitalWrite(6,LOW);
+
+  digitalWrite(7,HIGH);
+
+  delay(200);
+
+  digitalWrite(4,LOW);
+
+  digitalWrite(5,LOW);
+
+  digitalWrite(6,LOW);
+
+  digitalWrite(7,HIGH);
+
+  delay(400);
+
+}
+
+}
+
+}
+
+
 ## Built Sub system photo:  
 ![](https://user-images.githubusercontent.com/47130878/57273977-4de9ba00-70b7-11e9-8b18-dddcb5f9b10d.jpg)
 
