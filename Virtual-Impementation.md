@@ -63,25 +63,3 @@
 |6|Relay||5V 10A|2|-|
 |7|Spring|||2|-|
 
-# Virtual integration
-## Flow chart
-![](https://user-images.githubusercontent.com/47116049/54471400-5839b700-47de-11e9-8ab7-74560cb5cee5.jpeg)
-
-## Bill of materials
-|Sl.no|Part name|Material with which the part is made of|Description|Quantity|Fabrication|
-|-----|---------|---------------------------------------|-----------|--------|-----------|
-|1|Micro controller|Arduino mega|AT2560|1|-|
-|2|Bluetooth module|HC-06|Operating frequency:2.4GHz, Supply voltage:3.3V 50mA|1|-|
-|3|Breadboard||400 point solderless breadboard, 0.1 inches hole to hole spacing|1|-|
-|4|Jumper wires|Tin plated soft copper|Resistance:0.54m ohms per cm||-|
-|5|LED bulbs|Phosphor|Forward voltage:3.5V, Wavelength:400nm-700nm|1|-|
-|6|Resistor|Carbon|Resistance:100 ohms|2|-|
-|7|IC module|Silicon|Input supply:35V,750mA, Output supply:5V|1|
-|8|Piezo speaker||Range:1-5kHz|1|-|
-|9|Bass drum|Plastic|Diameter:51-56cm Depth:30-56cm|1|-|
-|10|High tom|Plastic|Diameter:15-51cm Depth:61cm|1|-|
-|11|Drumsticks|Plastic|Length:20-30cm|2|-|
-|12|DC motor||60rpm|2|-|
-|13|Cam|Acrylic sheet||2|-|
-|14|Relay||5V 10A|2|-|
-|15|Spring|||2|-|
