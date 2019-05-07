@@ -55,7 +55,7 @@
 ||**Safety**|-4|Static currents may form on surface of the drum which is not safe| 
 
 
-## Selected design is Design idea 3.
+## Selected design is Design idea 1.
 
 ## Clustering of sub-function and function in to sub-system in function tree
 ![](https://user-images.githubusercontent.com/47116049/53742275-4858d380-3ebe-11e9-9879-46a3d2a11a0e.jpg)
