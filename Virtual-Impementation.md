@@ -1,6 +1,8 @@
 # 3D model
 ![](https://user-images.githubusercontent.com/47130878/57239569-dcbfed80-7049-11e9-9fde-dade9f6b1f0f.png)
 
+![](https://user-images.githubusercontent.com/47130878/57239573-de89b100-7049-11e9-9828-e3e2ce918460.png)
+
 
 
 
@@ -57,7 +59,7 @@
 |3|Bluetooth module|HC-06|Operating frequency:2.4GHz, Supply voltage:3.3V 50mA|1|-|
 |4|IC module|Silicon|Input supply:35V,750mA, Output supply:5V|1|
 |5|Jumper wires|Tin plated soft copper|Resistance:0.54m ohms per cm||-|
-|6|Piezo speaker||Range:1-5kHz|1|-|
+|6|Piezo buzzer||Range:1-5kHz|1|-|
 
 ## Subsystem 3 - Articulation
 |Sl.no|Part name|Material with which the part is made of|Description|Quantity|Fabrication|
