@@ -47,4 +47,6 @@
 |16|L-clamp||half inch|14|-|
 |17|Stud|Metal|6mm length||-|
 |18|M-5 nuts and bolts||||-|
+|19|Hinges||one and half inch|3|-|
+
 
