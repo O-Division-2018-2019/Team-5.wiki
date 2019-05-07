@@ -1,0 +1,3 @@
+|Function|Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual output after testing|Pass/Fail|
+|----|---------|-----|----|-----|-----|
+|1|Code that can integrate with the dc motors and mechanism to produce music|Give different inputs in the form of code through app to produce music as per code|The drums should be able to produce sound as required|The drums were able to produce music|Pass|
