@@ -22,10 +22,8 @@ int piezoPin=8;
 
 int i;
 
-void setup() 
-{
-  // put your setup code here, to run once:
-
+void setup()   
+{  
   pinMode(4,OUTPUT);
 
 pinMode(5,OUTPUT);
@@ -48,8 +46,7 @@ delay(1000);
 
 }
 
-void loop() {
-  // put your main code here, to run repeatedly:
+void loop() {  
 
 char data=Serial.read();
 
